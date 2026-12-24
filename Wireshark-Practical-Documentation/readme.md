@@ -75,17 +75,9 @@ Capturing and analysing live network traffic with Wireshark, using display filte
 
 ![DNS](screenshots/dns.png)
 
-### DNS (testfire.net)
-
-![DNS (testfire.net)](screenshots/dns-2.png)
-
 ### DNS queries
 
 ![DNS queries](screenshots/dns-queries.png)
-
-### DNS queries (testfire.net)
-
-![DNS queries (testfire.net)](screenshots/dns-queries-2.png)
 
 ### DNS responses
 
