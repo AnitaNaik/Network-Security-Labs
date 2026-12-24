@@ -1,5 +1,4 @@
 # Network-Security-Labs
-# Network Security Labs
 
 ## About This Repository
 
